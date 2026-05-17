@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Al Azhar Tex — Premium Egyptian Textiles from Zagazig, Sharkia">
+    <title>Al Azhar Tex — Fine Fabrics from Egypt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════
+         TOAST NOTIFICATIONS
+         ═══════════════════════════════════════ -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ═══════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="nav-brand">
+                <img src="images/logo-nav-dark.jpg" alt="Al Azhar Tex Logo" class="nav-logo" id="navLogo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#process">Our Process</a></li>
+                <li><a href="#samples">Samples</a></li>
+                <li><a href="#showroom">Showroom</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="admin.html" class="nav-link" style="color: var(--gold);">Admin</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#showroom" class="btn btn-gold">Visit Showroom</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#collections" onclick="closeMenu()">Collections</a>
+        <a href="#process" onclick="closeMenu()">Our Process</a>
+        <a href="#samples" onclick="closeMenu()">Samples</a>
+        <a href="#showroom" onclick="closeMenu()">Showroom</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+        <a href="#showroom" class="btn btn-gold" onclick="closeMenu()">Visit Our Showroom</a>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         HERO
+         ═══════════════════════════════════════ -->
+    <section class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('https://kimi-web-img.moonshot.cn/img/media.istockphoto.com/a89a3c4b1c6f0ed4aa70fa8fdfc995a9098f2fc8.jpg');" id="heroBg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Est. Zagazig, Sharkia — Egypt</div>
+            <h1>Weaving <em>Excellence</em><br>Since Day One</h1>
+            <p>Premium Egyptian textiles crafted with integrity. Al Azhar Tex delivers world-class fabrics from the heart of the Nile Delta to global fashion houses.</p>
+            <div class="hero-buttons">
+                <a href="#collections" class="btn btn-gold">Explore Collections</a>
+                <a href="#process" class="btn btn-outline" style="color: white; border-color: rgba(255,255,255,0.5);">Our Story</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         VALUES
+         ═══════════════════════════════════════ -->
+    <section class="values section-padding" id="values">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Rooted in Quality</h2>
+                <p>Every thread tells a story of Egyptian heritage, sustainable practice, and uncompromising craftsmanship.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card reveal">
+                    <div class="value-img" style="background-image: url('https://kimi-web-img.moonshot.cn/img/media.istockphoto.com/c9a0740e84d29155b5f50b545cc9a9c644ab3623.jpg');"></div>
+                    <div class="value-content">
+                        <div class="value-icon">&#10022;</div>
+                        <h3>Premium Egyptian Cotton</h3>
+                        <p>Sourced from the finest cotton fields along the Nile, our raw materials set the global standard for softness, strength, and natural luster.</p>
+                    </div>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-img" style="background-image: url('https://kimi-web-img.moonshot.cn/img/sekem.com/d7af5234c3ff8a7d9c904bac22a957bf4990872f.jpeg');"></div>
+                    <div class="value-content">
+                        <div class="value-icon">&#9752;</div>
+                        <h3>Sustainable Sourcing</h3>
+                        <p>We partner with local Egyptian growers who practice responsible agriculture—minimizing water use and eliminating harmful pesticides.</p>
+                    </div>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-img" style="background-image: url('https://kimi-web-img.moonshot.cn/img/static.vecteezy.com/65caf41fa681059dcf7352efb46602d87e3d61da.jpeg');"></div>
+                    <div class="value-content">
+                        <div class="value-icon">&#9672;</div>
+                        <h3>Heritage Craftsmanship</h3>
+                        <p>Generations of textile expertise from Zagazig meet modern precision weaving—creating fabrics that honor tradition while embracing innovation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         DYNAMIC COLLECTIONS (Admin-Managed)
+         ═══════════════════════════════════════ -->
+    <section class="collections section-padding" id="collections">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Signature Collections</h2>
+                <p>From classic weaves to contemporary blends—discover the fabrics that define Al Azhar Tex.</p>
+            </div>
+            <div class="collections-grid" id="dynamicCollectionsGrid">
+                <!-- Products rendered dynamically via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PROCESS
+         ═══════════════════════════════════════ -->
+    <section class="process section-padding" id="process">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>From the Nile to the Loom</h2>
+                <p>Transparency is woven into every step of our process. See how your fabric comes to life.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-step reveal">
+                    <div class="process-img" style="background-image: url('https://kimi-web-img.moonshot.cn/img/www.textiletechnology.net/d6b432471303af427d0d43d470ea1ced2d1c1d46.jpeg');"></div>
+                    <div class="process-content">
+                        <div class="process-step-number">01</div>
+                        <h3>Spinning</h3>
+                        <p>Raw Egyptian cotton is carefully carded and spun into uniform, high-tensile yarn in our Zagazig facility.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal">
+                    <div class="process-img" style="background-image: url('https://kimi-web-img.moonshot.cn/img/www.shutterstock.com/ff4eb6f63c5bf5dfa283f321a1b0ee2f35916d2a.jpg');"></div>
+                    <div class="process-content">
+                        <div class="process-step-number">02</div>
+                        <h3>Weaving</h3>
+                        <p>State-of-the-art looms interlace warp and weft with micron-level precision, creating consistent, durable textiles.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal">
+                    <div class="process-img" style="background-image: url('https://kimi-web-img.moonshot.cn/img/thumbs.dreamstime.com/1f1388967686f02b25bdd4e36ae3961bfc075d1d.jpg');"></div>
+                    <div class="process-content">
+                        <div class="process-step-number">03</div>
+                        <h3>Dyeing</h3>
+                        <p>Eco-certified dyes penetrate deep into fibers for vibrant, colorfast results that resist fading wash after wash.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal">
+                    <div class="process-img" style="background-image: url('https://kimi-web-img.moonshot.cn/img/static.vecteezy.com/f508b093bd91a6a242e6e3e9018b3c1299782aab.jpg');"></div>
+                    <div class="process-content">
+                        <div class="process-step-number">04</div>
+                        <h3>Finishing</h3>
+                        <p>Final treatments—calendering, softening, and inspection—ensure every roll meets our five-star quality standard.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SAMPLES
+         ═══════════════════════════════════════ -->
+    <section class="samples section-padding" id="samples">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Touch the Quality</h2>
+                <p>Our fabric samples speak louder than words. Each swatch represents our commitment to texture, color accuracy, and finish.</p>
+            </div>
+            <div class="samples-grid">
+                <div class="sample-card reveal">
+                    <img src="images/sample-pink.png" alt="Al Azhar Tex Pink Fabric Sample" class="sample-img" loading="lazy">
+                    <div class="sample-info">
+                        <h4>Premium Pink Series</h4>
+                        <p>ITY Lycra Blend — Soft touch, high stretch</p>
+                    </div>
+                </div>
+                <div class="sample-card reveal">
+                    <img src="images/sample-swatch.jpg" alt="Al Azhar Tex Fabric Swatch Display" class="sample-img" loading="lazy">
+                    <div class="sample-info">
+                        <h4>Color Swatch Range</h4>
+                        <p>Multi-tone sampling for bulk orders</p>
+                    </div>
+                </div>
+                <div class="sample-card reveal">
+                    <img src="images/sample-tailor.jpg" alt="Al Azhar Tex Tailor Workspace" class="sample-img" loading="lazy">
+                    <div class="sample-info">
+                        <h4>Tailor's Choice</h4>
+                        <p>Workshop-grade durability & drape</p>
+                    </div>
+                </div>
+                <div class="sample-card reveal">
+                    <img src="images/sample-atelier.jpg" alt="Al Azhar Tex Sewing Station Sample" class="sample-img" loading="lazy">
+                    <div class="sample-info">
+                        <h4>Atelier Standard</h4>
+                        <p>Perfect for dressmaking & couture</p>
+                    </div>
+                </div>
+                <div class="sample-card reveal">
+                    <img src="images/sample-heritage.jpg" alt="Al Azhar Tex Vintage Sewing Setup" class="sample-img" loading="lazy">
+                    <div class="sample-info">
+                        <h4>Heritage Collection</h4>
+                        <p>Classic weaves with timeless appeal</p>
+                    </div>
+                </div>
+                <div class="sample-card reveal">
+                    <img src="images/sample-industrial.jpg" alt="Al Azhar Tex Factory Floor Sample" class="sample-img" loading="lazy">
+                    <div class="sample-info">
+                        <h4>Industrial Grade</h4>
+                        <p>High-volume production consistency</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SHOWROOM
+         ═══════════════════════════════════════ -->
+    <section class="showroom section-padding" id="showroom">
+        <div class="container">
+            <div class="showroom-grid">
+                <div class="showroom-img reveal">
+                    <img src="images/showroom-interior.jpg" alt="Al Azhar Tex Showroom Interior" loading="lazy">
+                </div>
+                <div class="showroom-content reveal">
+                    <h2>Visit Our Showroom in Zagazig</h2>
+                    <p>Step into our world of textiles. Our Sharkia showroom displays the full spectrum of Al Azhar Tex collections—from raw swatches to finished rolls. Whether you're a fashion brand, garment factory, or tailor, our team is ready to guide you.</p>
+                    <p style="font-style: italic; color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.2rem;">"Where Egyptian craftsmanship meets global standards."</p>
+
+                    <div class="showroom-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">&#128205;</div>
+                            <div class="detail-text">
+                                <h4>Location</h4>
+                                <p>Zagazig, Sharkia Governorate<br>Egypt, Nile Delta Region</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">&#128222;</div>
+                            <div class="detail-text">
+                                <h4>Contact</h4>
+                                <p>+20 XX XXXX XXXX<br>info@alazhartex.com</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">&#128336;</div>
+                            <div class="detail-text">
+                                <h4>Working Hours</h4>
+                                <p>Saturday — Thursday: 9:00 AM - 6:00 PM<br>Friday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 20px;">Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         BRAND IDENTITY
+         ═══════════════════════════════════════ -->
+    <section class="brand section-padding" id="brand">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>A Brand You Can Trust</h2>
+                <p>Professionalism woven into every detail—from our stationery to our digital presence.</p>
+            </div>
+            <div class="brand-grid">
+                <div class="brand-card reveal">
+                    <img src="images/brand-system.jpg" alt="Al Azhar Tex Complete Brand System" loading="lazy">
+                    <div class="brand-card-content">
+                        <h3>Complete Brand System</h3>
+                        <p>Cohesive visual identity across all touchpoints—digital, print, and packaging.</p>
+                    </div>
+                </div>
+                <div class="brand-card reveal">
+                    <img src="images/brand-stationery.jpg" alt="Al Azhar Tex Corporate Stationery" loading="lazy">
+                    <div class="brand-card-content">
+                        <h3>Corporate Excellence</h3>
+                        <p>Professional materials that reflect our commitment to quality in every interaction.</p>
+                    </div>
+                </div>
+                <div class="brand-card reveal">
+                    <img src="images/brand-collateral.jpg" alt="Al Azhar Tex Premium Collateral" loading="lazy">
+                    <div class="brand-card-content">
+                        <h3>Premium Collateral</h3>
+                        <p>From business cards to banners, we present Al Azhar Tex with pride and precision.</p>
+                    </div>
+                </div>
+                <div class="brand-card reveal">
+                    <img src="images/brand-gold.jpg" alt="Al Azhar Tex Gold Identity" loading="lazy">
+                    <div class="brand-card-content">
+                        <h3>Gold Standard</h3>
+                        <p>Our signature navy-and-gold mark symbolizes the premium quality we deliver daily.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════ -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo-footer-gold.jpg" alt="Al Azhar Tex Gold Logo">
+                    <p>Al Azhar Tex is a leading Egyptian textile manufacturer based in Zagazig, Sharkia. We specialize in premium fabrics for fashion, home, and industrial applications—delivering quality from the Nile Delta to the world.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#process">Our Process</a></li>
+                        <li><a href="#samples">Samples</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#showroom">Showroom</a></li>
+                        <li><a href="#brand">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Al Azhar Tex — Fine Fabrics. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="LinkedIn">LI</a>
+                    <a href="#" aria-label="WhatsApp">WA</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════
+         ADMIN PANEL
+         ═══════════════════════════════════════ -->
+    <button class="admin-toggle" id="adminToggle" title="Open Admin Panel" aria-label="Open product management panel">
+        &#9881;
+    </button>
+
+    <div class="admin-panel-overlay" id="adminOverlay"></div>
+
+    <div class="admin-panel" id="adminPanel">
+        <div class="admin-header">
+            <h2><span>&#9881;</span> Control Panel</h2>
+            <button class="admin-close" id="adminClose" aria-label="Close admin panel">&#10005;</button>
+        </div>
+
+        <div class="admin-tabs">
+            <button class="admin-tab active" data-tab="addSection">Add Product</button>
+            <button class="admin-tab" data-tab="listSection">Product List</button>
+            <button class="admin-tab" data-tab="exportSection">Export / Import</button>
+        </div>
+
+        <div class="admin-body">
+            <!-- ADD / EDIT PRODUCT -->
+            <div class="admin-section active" id="addSection">
+                <h3 id="formTitle">Add New Product</h3>
+                <form id="productForm">
+                    <div class="form-group">
+                        <label for="productName">Product Name *</label>
+                        <input type="text" id="productName" placeholder="e.g., Pirlanta Collection" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="productCategory">Category</label>
+                            <select id="productCategory">
+                                <option value="Classic">Classic</option>
+                                <option value="Premium">Premium</option>
+                                <option value="Specialty">Specialty</option>
+                                <option value="Custom">Custom</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="productPrice">Price (optional)</label>
+                            <input type="text" id="productPrice" placeholder="e.g., $25/meter">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productDesc">Description</label>
+                        <textarea id="productDesc" rows="3" placeholder="Brief description of the fabric..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Product Image</label>
+                        <div class="form-row">
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <input type="file" id="productImage" accept="image/*">
+                                <p class="hint">Upload from device</p>
+                            </div>
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <input type="text" id="imageUrl" placeholder="https://... or images/...">
+                                <p class="hint">Or paste image URL</p>
+                            </div>
+                        </div>
+                        <div class="image-preview" id="imagePreview">
+                            <span>Image preview will appear here</span>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 12px; margin-top: 24px;">
+                        <button type="submit" class="btn btn-success" id="submitBtn">
+                            <span>+</span> Add Product
+                        </button>
+                        <button type="button" class="btn btn-outline hidden" id="cancelEdit">
+                            Cancel
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- PRODUCT LIST -->
+            <div class="admin-section" id="listSection">
+                <h3>Manage Products</h3>
+                <div class="product-list" id="productList">
+                    <!-- Rendered dynamically -->
+                </div>
+            </div>
+
+            <!-- EXPORT / IMPORT -->
+            <div class="admin-section" id="exportSection">
+                <h3>Export / Import Data</h3>
+                <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 16px;">
+                    Copy the JSON below to backup your products. Paste JSON and click Import to restore.
+                </p>
+                <div class="export-area">
+                    <label>Product Data (JSON)</label>
+                    <textarea id="exportArea" readonly></textarea>
+                </div>
+                <div style="display: flex; gap: 12px; margin-top: 16px;">
+                    <button class="btn btn-primary btn-sm" id="importBtn">Import Data</button>
+                    <button class="btn btn-danger btn-sm" id="clearAllBtn">Clear All</button>
+                </div>
+                <p class="export-hint">
+                    <strong>Note:</strong> Data is stored in your browser's <code>localStorage</code>. 
+                    It will persist across sessions on this device but will not sync to other devices. 
+                    Use Export/Import to transfer data between browsers.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
